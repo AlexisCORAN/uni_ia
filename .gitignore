@@ -1,0 +1,11 @@
+bin/
+data/
+etc/
+lib/
+lib64/
+plots/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+share/
